@@ -1,0 +1,143 @@
+body{
+   background-color: whitesmoke;
+   justify-content: center;
+   text-align: center;
+}
+header{
+    background-color: blue;
+}
+#nav{
+    text-align: center;
+    background-color: rgb(166, 166, 185);
+   
+    
+}
+.CV{
+    width: 70px;
+    margin-top: 10px ;
+    border-radius: 60%;
+  
+}
+.a{
+
+    text-align: center;
+    margin-top: 10%;
+    gap: 20%;
+
+    
+}
+.try{
+   
+    margin-right: 40%;
+   justify-content: left;
+   
+}
+.cqv{
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+    background-color:white;
+   margin-bottom: 1em;
+   border-radius: 20px;
+   box-shadow: darkgray;
+}
+.skill-bar{
+        display: flex;
+    align-items: center;
+    font-size: 0.7em;
+    margin-bottom: 5px;
+}
+.bar{
+    flex-grow: 1;
+    height: 20px;
+    background: #fffdfd;
+    margin: 0 10px;
+    position: relative;
+
+}
+.fill{
+    height: 100%;
+    background: #5856a3;
+    position: absolute;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fil{
+    height: 100%;
+    background: red;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.filll{
+    height: 100%;
+    background: green;
+    position: absolute;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fi{
+    height: 100%;
+    background:yellow;
+    position: absolute;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.qu{
+     padding: 20px;
+    max-width: 800px;
+    margin: auto;
+    background-color:white;
+   margin-bottom: 1em;
+   border-radius: 25px;
+   box-shadow: darkgray;
+    }
+    .kom{
+     padding: 20px;
+    max-width: 800px;
+    margin: auto;
+    background-color: #fff;
+   margin-bottom: 1em;
+   border-radius: 20px;
+   box-shadow: darkgray;
+}
+    img{
+        width: 150px;
+        height: 100px;
+        padding: 20px;
+        background-color: #fff;
+       
+
+    }
+    .projects{
+         display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+    }
+    .tu{
+        padding: 20px;
+    max-width: 800px;
+    margin: auto;
+    background-color:white;
+   margin-bottom: 1em;
+   border-radius: 5px;
+   box-shadow: darkgray; 
+    }
+    footer{
+        background-color: blue;
+    }
+    .h{
+        background-color: rgb(253, 20, 20);
+        color: black;
+    }
+    .j{
+        background-color: blue;
+        color: chartreuse;
+    }
